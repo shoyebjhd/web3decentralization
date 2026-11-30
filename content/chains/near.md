@@ -1,12 +1,12 @@
 ---
 title: "Near Decentralization Audit"
 description: "chain: near name: Near consensus: Nightshade Sharding + Doomslug PoS composite: 60."
-live_validators: 345
+live_validators: 352
 live_validators_source: near-public-rpc
-live_nakamoto_33: 10
+live_nakamoto_33: 9
 live_nakamoto_source: computed-live
-live_updated: 2026-11-23T17:48:03.147Z
-lastmod: 2026-11-23
+live_updated: 2026-11-30T18:51:04.096Z
+lastmod: 2026-11-30
 ---
 
 # Near Decentralization Audit
