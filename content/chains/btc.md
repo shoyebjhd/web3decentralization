@@ -1,13 +1,13 @@
 ---
 title: "Bitcoin Decentralization Audit"
 description: "chain: btc name: Bitcoin consensus: Nakamoto Proof of Work composite: 84."
-live_validators: 21529
+live_validators: 22379
 live_validators_source: bitnodes
 live_nakamoto_33: 
 live_nakamoto_source: audited
 live_label: illustrative live data — reachable nodes, not miners; no stake/Nakamoto concept
-live_updated: 2026-11-30T18:51:04.096Z
-lastmod: 2026-11-30
+live_updated: 2026-12-07T18:55:02.358Z
+lastmod: 2026-12-07
 ---
 
 # Bitcoin Decentralization Audit

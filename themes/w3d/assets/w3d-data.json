@@ -491,32 +491,32 @@
         }
     ],
     "live": {
-        "updated": "2026-11-30T18:51:04.096Z",
+        "updated": "2026-12-07T18:55:02.358Z",
         "chains": {
             "btc": {
-                "validators": 21529,
+                "validators": 22379,
                 "validators_source": "bitnodes",
                 "nakamoto_33": null,
                 "nakamoto_source": "audited",
                 "label": "illustrative live data — reachable nodes, not miners; no stake/Nakamoto concept"
             },
             "sol": {
-                "validators": 650,
+                "validators": 636,
                 "validators_source": "solana-public-rpc",
-                "nakamoto_33": 17,
+                "nakamoto_33": 18,
                 "nakamoto_source": "computed-live"
             },
             "ada": {
-                "validators": 6176,
+                "validators": 6179,
                 "validators_source": "koios.rest",
                 "nakamoto_33": null,
                 "nakamoto_source": "audited",
                 "label": "illustrative live data — koios pool-registry count; no keyless stake distribution, Nakamoto from audited snapshot"
             },
             "avax": {
-                "validators": 602,
+                "validators": 607,
                 "validators_source": "avax-public-api",
-                "nakamoto_33": 25,
+                "nakamoto_33": 24,
                 "nakamoto_source": "computed-live"
             },
             "cosmos": {
@@ -540,13 +540,13 @@
                 "label": "illustrative live data — no stake distribution, Nakamoto from audited snapshot"
             },
             "apt": {
-                "validators": 80,
+                "validators": 78,
                 "validators_source": "aptos-public-fullnode",
                 "nakamoto_33": 13,
                 "nakamoto_source": "computed-live"
             },
             "near": {
-                "validators": 352,
+                "validators": 349,
                 "validators_source": "near-public-rpc",
                 "nakamoto_33": 9,
                 "nakamoto_source": "computed-live"
