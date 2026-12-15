@@ -1,12 +1,12 @@
 ---
 title: "Solana Decentralization Audit"
 description: "chain: sol name: Solana consensus: Proof of History + PoS composite: 53."
-live_validators: 636
+live_validators: 635
 live_validators_source: solana-public-rpc
 live_nakamoto_33: 18
 live_nakamoto_source: computed-live
-live_updated: 2026-12-07T18:55:02.358Z
-lastmod: 2026-12-07
+live_updated: 2026-12-15T01:09:21.447Z
+lastmod: 2026-12-15
 ---
 
 # Solana Decentralization Audit

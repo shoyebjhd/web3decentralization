@@ -1,12 +1,12 @@
 ---
 title: "Aptos Decentralization Audit"
 description: "chain: apt name: Aptos consensus: AptosBFT (Proof of Stake + Block-STM) composite: 49."
-live_validators: 78
+live_validators: 77
 live_validators_source: aptos-public-fullnode
 live_nakamoto_33: 13
 live_nakamoto_source: computed-live
-live_updated: 2026-12-07T18:55:02.358Z
-lastmod: 2026-12-07
+live_updated: 2026-12-15T01:09:21.447Z
+lastmod: 2026-12-15
 ---
 
 # Aptos Decentralization Audit
