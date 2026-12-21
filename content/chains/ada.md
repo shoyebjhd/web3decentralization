@@ -1,13 +1,13 @@
 ---
 title: "Cardano Decentralization Audit"
 description: "chain: ada name: Cardano consensus: Ouroboros Proof of Stake composite: 70."
-live_validators: 6180
+live_validators: 6182
 live_validators_source: koios.rest
 live_nakamoto_33: 
 live_nakamoto_source: audited
 live_label: illustrative live data — koios pool-registry count; no keyless stake distribution, Nakamoto from audited snapshot
-live_updated: 2026-12-15T01:09:21.447Z
-lastmod: 2026-12-15
+live_updated: 2026-12-21T14:44:18.080Z
+lastmod: 2026-12-21
 ---
 
 # Cardano Decentralization Audit

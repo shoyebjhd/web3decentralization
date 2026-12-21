@@ -491,32 +491,32 @@
         }
     ],
     "live": {
-        "updated": "2026-12-15T01:09:21.447Z",
+        "updated": "2026-12-21T14:44:18.080Z",
         "chains": {
             "btc": {
-                "validators": 23085,
+                "validators": 23254,
                 "validators_source": "bitnodes",
                 "nakamoto_33": null,
                 "nakamoto_source": "audited",
                 "label": "illustrative live data — reachable nodes, not miners; no stake/Nakamoto concept"
             },
             "sol": {
-                "validators": 635,
+                "validators": 642,
                 "validators_source": "solana-public-rpc",
                 "nakamoto_33": 18,
                 "nakamoto_source": "computed-live"
             },
             "ada": {
-                "validators": 6180,
+                "validators": 6182,
                 "validators_source": "koios.rest",
                 "nakamoto_33": null,
                 "nakamoto_source": "audited",
                 "label": "illustrative live data — koios pool-registry count; no keyless stake distribution, Nakamoto from audited snapshot"
             },
             "avax": {
-                "validators": 608,
+                "validators": 609,
                 "validators_source": "avax-public-api",
-                "nakamoto_33": 25,
+                "nakamoto_33": 26,
                 "nakamoto_source": "computed-live"
             },
             "cosmos": {
@@ -546,7 +546,7 @@
                 "nakamoto_source": "computed-live"
             },
             "near": {
-                "validators": 317,
+                "validators": 316,
                 "validators_source": "near-public-rpc",
                 "nakamoto_33": 9,
                 "nakamoto_source": "computed-live"
