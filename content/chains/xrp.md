@@ -6,8 +6,8 @@ live_validators_source: ripple-official-unl
 live_nakamoto_33: 
 live_nakamoto_source: audited
 live_label: illustrative live data — Ripple-published UNL validator list; no stake concept
-live_updated: 2026-12-21T14:44:18.080Z
-lastmod: 2026-12-21
+live_updated: 2026-12-28T16:00:14.087Z
+lastmod: 2026-12-28
 ---
 
 # XRP Ledger Decentralization Audit

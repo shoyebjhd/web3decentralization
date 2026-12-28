@@ -5,8 +5,8 @@ live_validators: 180
 live_validators_source: cosmos.directory
 live_nakamoto_33: 3
 live_nakamoto_source: computed-live
-live_updated: 2026-12-21T14:44:18.080Z
-lastmod: 2026-12-21
+live_updated: 2026-12-28T16:00:14.087Z
+lastmod: 2026-12-28
 ---
 
 # Cosmos Decentralization Audit

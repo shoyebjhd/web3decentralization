@@ -5,8 +5,8 @@ live_validators: 77
 live_validators_source: aptos-public-fullnode
 live_nakamoto_33: 13
 live_nakamoto_source: computed-live
-live_updated: 2026-12-21T14:44:18.080Z
-lastmod: 2026-12-21
+live_updated: 2026-12-28T16:00:14.087Z
+lastmod: 2026-12-28
 ---
 
 # Aptos Decentralization Audit

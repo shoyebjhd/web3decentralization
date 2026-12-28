@@ -1,12 +1,12 @@
 ---
 title: "Avalanche Decentralization Audit"
 description: "chain: avax name: Avalanche consensus: Snowman / Avalanche PoS composite: 57."
-live_validators: 609
+live_validators: 601
 live_validators_source: avax-public-api
-live_nakamoto_33: 26
+live_nakamoto_33: 24
 live_nakamoto_source: computed-live
-live_updated: 2026-12-21T14:44:18.080Z
-lastmod: 2026-12-21
+live_updated: 2026-12-28T16:00:14.087Z
+lastmod: 2026-12-28
 ---
 
 # Avalanche Decentralization Audit
